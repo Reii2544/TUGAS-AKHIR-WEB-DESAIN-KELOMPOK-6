@@ -1,4 +1,4 @@
-# ✂️ Cut & Co. — Website Reservasi Barbershop
+#  Cut & Co. — Website Reservasi Barbershop
 
 **Tugas Akhir Semester (UAS) Mata Kuliah Web Desain**  
 **Kelompok 6**
@@ -7,17 +7,17 @@ Cut & Co. merupakan proyek website reservasi barbershop dengan desain clean, mod
 
 Proyek ini dibuat sebagai tugas akhir semester mata kuliah Web Desain dengan menggunakan HTML, CSS, dan JavaScript tanpa backend.
 
-## 👥 Anggota Kelompok 6
+##  Anggota Kelompok 6
 
 | No. | Nama | NPM |
 |---|---|---|
 | 1. | Rainal Hanafi | 2025606601044 |
 | 2. | Gemi Pranata | 2025606601034 |
-| 3. | Freda | 2025606601011 |
+| 3. | Freda Adi Wardana | 2025606601011 |
 | 4. | Aulia | 2025606601029 |
 | 4. | Tirta Saputra | 20256066010xx |
 
-## ✨ Fitur Website
+##  Fitur Website
 
 - **Lima Halaman Responsif:** Beranda, layanan, stylist, reservasi, dan konfirmasi.
 - **Katalog Layanan:** Menampilkan berbagai layanan barbershop dengan filter kategori dan navigasi mobile.
@@ -28,7 +28,7 @@ Proyek ini dibuat sebagai tugas akhir semester mata kuliah Web Desain dengan men
 - **LocalStorage:** Menyimpan draft, daftar reservasi, dan data konfirmasi pada browser.
 - **Cetak Konfirmasi:** Memungkinkan pelanggan mencetak bukti reservasi melalui dialog cetak browser.
 
-## 🛠️ Teknologi yang Digunakan
+##  Teknologi yang Digunakan
 
 | Teknologi | Kegunaan |
 |---|---|
@@ -40,7 +40,7 @@ Proyek ini dibuat sebagai tugas akhir semester mata kuliah Web Desain dengan men
 | Google Fonts | Tipografi website |
 | Unsplash | Sumber foto untuk tampilan website |
 
-## 📁 Struktur Folder
+##  Struktur Folder
 
 ```text
 Cut & Co/
@@ -62,7 +62,7 @@ Cut & Co/
     └── booking.js
 ```
 
-## 🚀 Cara Menjalankan Website
+##  Cara Menjalankan Website
 
 Website dapat dijalankan secara langsung melalui browser maupun menggunakan server lokal.
 
@@ -86,7 +86,7 @@ Kemudian buka alamat berikut pada browser:
 http://localhost:8000
 ```
 
-## ⚠️ Batasan Proyek
+##  Batasan Proyek
 
 - Website bersifat statis dan belum menggunakan backend.
 - Data reservasi hanya tersimpan pada LocalStorage di browser dan perangkat yang digunakan.
@@ -95,7 +95,7 @@ http://localhost:8000
 - Foto Unsplash dan Google Fonts membutuhkan koneksi internet.
 - Website belum memiliki fitur pembayaran online.
 
-## 🎯 Tujuan Pembuatan
+##  Tujuan Pembuatan
 
 Proyek ini dibuat sebagai bentuk penerapan materi mata kuliah Web Desain dalam membangun website yang memiliki tampilan menarik, responsif, dan interaktif. Melalui Cut & Co., kami mengembangkan konsep website reservasi barbershop yang memudahkan pelanggan dalam mengenal layanan dan melakukan simulasi pemesanan secara online.
 
