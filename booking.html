@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Atur Jadwal — Cut & Co.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script defer src="js/data.js"></script>
+    <script defer src="js/main.js"></script>
+    <script defer src="js/booking.js"></script>
+  </head>
+
+  <body>
+    <div id="site-header"></div>
+    <main class="booking-page">
+      <header class="page-intro booking-intro">
+        <h1>Atur jadwal<br /><em>yang pas buat kamu.</em></h1>
+        <p>Pilih layanan dan waktu. Kami siapkan sisanya.</p>
+      </header>
+      <div class="booking-layout">
+        <section class="booking-main">
+          <div class="progress" id="booking-progress"></div>
+          <div id="booking-step"></div>
+          <div class="booking-controls">
+            <button
+              class="button button-outline"
+              id="previous-step"
+              type="button"
+            >
+              ← Kembali</button
+            ><button class="button button-dark" id="next-step" type="button">
+              Lanjutkan <span>→</span>
+            </button>
+          </div>
+        </section>
+        <aside class="booking-summary">
+          <span class="eyebrow">JADWAL KAMU</span>
+          <h2>Ringkasan.</h2>
+          <div id="booking-summary-content"></div>
+          <p class="summary-note">Bayar langsung saat kamu datang.</p>
+        </aside>
+      </div>
+    </main>
+    <div id="site-footer"></div>
+  </body>
+</html>
