@@ -14,8 +14,8 @@ Proyek ini dibuat sebagai tugas akhir semester mata kuliah Web Desain dengan men
 | 1. | Rainal Hanafi | 2025606601044 |
 | 2. | Gemi Pranata | 2025606601034 |
 | 3. | Freda Adi Wardana | 2025606601011 |
-| 4. | Aulia | 2025606601029 |
-| 4. | Tirta Saputra | 20256066010xx |
+| 4. | Aulia Zahrotul Janah | 2025606601029 |
+| 4. | Tirta Saputra | 2025606601028 |
 
 ##  Fitur Website
 
