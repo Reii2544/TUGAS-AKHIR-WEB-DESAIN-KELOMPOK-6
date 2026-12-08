@@ -1,13 +1,13 @@
 const SERVICES = [
   {
-    id: "classic-cut",
+    id: "crew-cut",
     name: "The Classic Cut",
     category: "Hair",
-    description: "Potongan klasik yang pas dengan gaya kamu.",
-    duration: 45,
-    price: 450000,
+    description: "Crew cut adalah potongan rambut pria pendek yang klasik, rapi, dan mudah dirawat.",
+    duration: 30,
+    price: 150000,
     image:
-      "https://images.fresha.com/lead-images/placeholders/barbershop-13.jpg?class=venue-gallery-large",
+      "https://i.pinimg.com/474x/22/cd/cf/22cdcf66419c8545d433958db16219c3.jpg",
   },
   {
     id: "skin-fade",
