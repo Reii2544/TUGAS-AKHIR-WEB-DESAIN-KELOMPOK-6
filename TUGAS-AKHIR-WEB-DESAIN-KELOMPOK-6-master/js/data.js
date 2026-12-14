@@ -14,8 +14,8 @@ const SERVICES = [
     name: "wolf cut",
     category: "Hair",
     description: "model potongan rambut berlapis (layered) yang memadukan gaya shag era 1970-an dan mullet era 1980-an.",
-    duration: 60,
-    price: 250000,
+    duration: 30,
+    price: 3000000,
     image:
       "https://api.watsons.co.id/api/v2/wtcid/blog/wp-content/uploads/image-235.png",
   },
