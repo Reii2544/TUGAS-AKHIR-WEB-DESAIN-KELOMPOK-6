@@ -17,7 +17,7 @@ const SERVICES = [
     duration: 60,
     price: 250000,
     image:
-      "https://www.watsons.co.id/en/blog/latest-trend-id/6-gaya-rambut-wolf-cut-pria-yang-keren-abis",
+      "https://api.watsons.co.id/api/v2/wtcid/blog/wp-content/uploads/image-235.png",
   },
   {
     id: "beard-shape",
